@@ -1,0 +1,561 @@
+Year,Region,Fuel_Type,Registered_Vehicles
+2010,Stockholm,Petrol,74862
+2010,Stockholm,Diesel,11046
+2010,Stockholm,Electric,14919
+2010,Stockholm,Hybrid,29760
+2010,Västra Götaland,Petrol,52440
+2010,Västra Götaland,Diesel,69322
+2010,Västra Götaland,Electric,9826
+2010,Västra Götaland,Hybrid,40180
+2010,Skåne,Petrol,12459
+2010,Skåne,Diesel,8391
+2010,Skåne,Electric,7952
+2010,Skåne,Hybrid,28962
+2010,Uppsala,Petrol,44474
+2010,Uppsala,Diesel,10057
+2010,Uppsala,Electric,5107
+2010,Uppsala,Hybrid,26301
+2010,Östergötland,Petrol,28117
+2010,Östergötland,Diesel,5860
+2010,Östergötland,Electric,518
+2010,Östergötland,Hybrid,22498
+2010,Dalarna,Petrol,5794
+2010,Dalarna,Diesel,4012
+2010,Dalarna,Electric,1147
+2010,Dalarna,Hybrid,5541
+2010,Gävleborg,Petrol,30021
+2010,Gävleborg,Diesel,6952
+2010,Gävleborg,Electric,965
+2010,Gävleborg,Hybrid,30250
+2010,Västerbotten,Petrol,34560
+2010,Västerbotten,Diesel,4912
+2010,Västerbotten,Electric,1708
+2010,Västerbotten,Hybrid,6967
+2010,Norrbotten,Petrol,11724
+2010,Norrbotten,Diesel,13936
+2010,Norrbotten,Electric,447
+2010,Norrbotten,Hybrid,10391
+2010,Jönköping,Petrol,17984
+2010,Jönköping,Diesel,38587
+2010,Jönköping,Electric,4117
+2010,Jönköping,Hybrid,15585
+2011,Stockholm,Petrol,40959
+2011,Stockholm,Diesel,37071
+2011,Stockholm,Electric,23667
+2011,Stockholm,Hybrid,106812
+2011,Västra Götaland,Petrol,38028
+2011,Västra Götaland,Diesel,61380
+2011,Västra Götaland,Electric,15424
+2011,Västra Götaland,Hybrid,14110
+2011,Skåne,Petrol,60600
+2011,Skåne,Diesel,52020
+2011,Skåne,Electric,10017
+2011,Skåne,Hybrid,23389
+2011,Uppsala,Petrol,33196
+2011,Uppsala,Diesel,42682
+2011,Uppsala,Electric,12368
+2011,Uppsala,Hybrid,50261
+2011,Östergötland,Petrol,52640
+2011,Östergötland,Diesel,7875
+2011,Östergötland,Electric,1756
+2011,Östergötland,Hybrid,3877
+2011,Dalarna,Petrol,8257
+2011,Dalarna,Diesel,18802
+2011,Dalarna,Electric,3322
+2011,Dalarna,Hybrid,6823
+2011,Gävleborg,Petrol,25642
+2011,Gävleborg,Diesel,35088
+2011,Gävleborg,Electric,2343
+2011,Gävleborg,Hybrid,20262
+2011,Västerbotten,Petrol,19732
+2011,Västerbotten,Diesel,23365
+2011,Västerbotten,Electric,5372
+2011,Västerbotten,Hybrid,13691
+2011,Norrbotten,Petrol,16984
+2011,Norrbotten,Diesel,19738
+2011,Norrbotten,Electric,1638
+2011,Norrbotten,Hybrid,10271
+2011,Jönköping,Petrol,23195
+2011,Jönköping,Diesel,35809
+2011,Jönköping,Electric,6849
+2011,Jönköping,Hybrid,3744
+2012,Stockholm,Petrol,93780
+2012,Stockholm,Diesel,124815
+2012,Stockholm,Electric,32883
+2012,Stockholm,Hybrid,41481
+2012,Västra Götaland,Petrol,25022
+2012,Västra Götaland,Diesel,13740
+2012,Västra Götaland,Electric,31060
+2012,Västra Götaland,Hybrid,29796
+2012,Skåne,Petrol,54050
+2012,Skåne,Diesel,81946
+2012,Skåne,Electric,34239
+2012,Skåne,Hybrid,97943
+2012,Uppsala,Petrol,42014
+2012,Uppsala,Diesel,7510
+2012,Uppsala,Electric,21093
+2012,Uppsala,Hybrid,21459
+2012,Östergötland,Petrol,16752
+2012,Östergötland,Diesel,15518
+2012,Östergötland,Electric,11510
+2012,Östergötland,Hybrid,23137
+2012,Dalarna,Petrol,9067
+2012,Dalarna,Diesel,16858
+2012,Dalarna,Electric,4052
+2012,Dalarna,Hybrid,19506
+2012,Gävleborg,Petrol,8107
+2012,Gävleborg,Diesel,20164
+2012,Gävleborg,Electric,10350
+2012,Gävleborg,Hybrid,18104
+2012,Västerbotten,Petrol,3737
+2012,Västerbotten,Diesel,14740
+2012,Västerbotten,Electric,8472
+2012,Västerbotten,Hybrid,3899
+2012,Norrbotten,Petrol,24394
+2012,Norrbotten,Diesel,7666
+2012,Norrbotten,Electric,9883
+2012,Norrbotten,Hybrid,10281
+2012,Jönköping,Petrol,24828
+2012,Jönköping,Diesel,20227
+2012,Jönköping,Electric,12122
+2012,Jönköping,Hybrid,30133
+2013,Stockholm,Petrol,18438
+2013,Stockholm,Diesel,65733
+2013,Stockholm,Electric,43815
+2013,Stockholm,Hybrid,115911
+2013,Västra Götaland,Petrol,20854
+2013,Västra Götaland,Diesel,57620
+2013,Västra Götaland,Electric,19456
+2013,Västra Götaland,Hybrid,64458
+2013,Skåne,Petrol,86508
+2013,Skåne,Diesel,77346
+2013,Skåne,Electric,39299
+2013,Skåne,Hybrid,50223
+2013,Uppsala,Petrol,34862
+2013,Uppsala,Diesel,26178
+2013,Uppsala,Electric,29860
+2013,Uppsala,Hybrid,25075
+2013,Östergötland,Petrol,8201
+2013,Östergötland,Diesel,11520
+2013,Östergötland,Electric,19363
+2013,Östergötland,Hybrid,34305
+2013,Dalarna,Petrol,4949
+2013,Dalarna,Diesel,18833
+2013,Dalarna,Electric,8986
+2013,Dalarna,Hybrid,6494
+2013,Gävleborg,Petrol,11841
+2013,Gävleborg,Diesel,28948
+2013,Gävleborg,Electric,5050
+2013,Gävleborg,Hybrid,20080
+2013,Västerbotten,Petrol,16957
+2013,Västerbotten,Diesel,15069
+2013,Västerbotten,Electric,7143
+2013,Västerbotten,Hybrid,25696
+2013,Norrbotten,Petrol,11219
+2013,Norrbotten,Diesel,5745
+2013,Norrbotten,Electric,10069
+2013,Norrbotten,Hybrid,25391
+2013,Jönköping,Petrol,24505
+2013,Jönköping,Diesel,29586
+2013,Jönköping,Electric,23767
+2013,Jönköping,Hybrid,8307
+2014,Stockholm,Petrol,60453
+2014,Stockholm,Diesel,20295
+2014,Stockholm,Electric,36084
+2014,Stockholm,Hybrid,57507
+2014,Västra Götaland,Petrol,75422
+2014,Västra Götaland,Diesel,23796
+2014,Västra Götaland,Electric,10578
+2014,Västra Götaland,Hybrid,83636
+2014,Skåne,Petrol,14329
+2014,Skåne,Diesel,41943
+2014,Skåne,Electric,9914
+2014,Skåne,Hybrid,60467
+2014,Uppsala,Petrol,31160
+2014,Uppsala,Diesel,21232
+2014,Uppsala,Electric,21096
+2014,Uppsala,Hybrid,41182
+2014,Östergötland,Petrol,49064
+2014,Östergötland,Diesel,8180
+2014,Östergötland,Electric,17381
+2014,Östergötland,Hybrid,15045
+2014,Dalarna,Petrol,13561
+2014,Dalarna,Diesel,4964
+2014,Dalarna,Electric,5338
+2014,Dalarna,Hybrid,13923
+2014,Gävleborg,Petrol,26146
+2014,Gävleborg,Diesel,26485
+2014,Gävleborg,Electric,16720
+2014,Gävleborg,Hybrid,22980
+2014,Västerbotten,Petrol,25446
+2014,Västerbotten,Diesel,15622
+2014,Västerbotten,Electric,9907
+2014,Västerbotten,Hybrid,20237
+2014,Norrbotten,Petrol,24262
+2014,Norrbotten,Diesel,9612
+2014,Norrbotten,Electric,8298
+2014,Norrbotten,Hybrid,3366
+2014,Jönköping,Petrol,5129
+2014,Jönköping,Diesel,3334
+2014,Jönköping,Electric,25668
+2014,Jönköping,Hybrid,6873
+2015,Stockholm,Petrol,70617
+2015,Stockholm,Diesel,84456
+2015,Stockholm,Electric,71637
+2015,Stockholm,Hybrid,19227
+2015,Västra Götaland,Petrol,79098
+2015,Västra Götaland,Diesel,24156
+2015,Västra Götaland,Electric,39218
+2015,Västra Götaland,Hybrid,55286
+2015,Skåne,Petrol,26895
+2015,Skåne,Diesel,51181
+2015,Skåne,Electric,50108
+2015,Skåne,Hybrid,49172
+2015,Uppsala,Petrol,18321
+2015,Uppsala,Diesel,44013
+2015,Uppsala,Electric,10098
+2015,Uppsala,Hybrid,21123
+2015,Östergötland,Petrol,32862
+2015,Östergötland,Diesel,17826
+2015,Östergötland,Electric,22957
+2015,Östergötland,Hybrid,27599
+2015,Dalarna,Petrol,4899
+2015,Dalarna,Diesel,11824
+2015,Dalarna,Electric,5649
+2015,Dalarna,Hybrid,12492
+2015,Gävleborg,Petrol,12237
+2015,Gävleborg,Diesel,14692
+2015,Gävleborg,Electric,9499
+2015,Gävleborg,Hybrid,19727
+2015,Västerbotten,Petrol,15775
+2015,Västerbotten,Diesel,11351
+2015,Västerbotten,Electric,24313
+2015,Västerbotten,Hybrid,6310
+2015,Norrbotten,Petrol,16505
+2015,Norrbotten,Diesel,5988
+2015,Norrbotten,Electric,8329
+2015,Norrbotten,Hybrid,8456
+2015,Jönköping,Petrol,22747
+2015,Jönköping,Diesel,26177
+2015,Jönköping,Electric,28376
+2015,Jönköping,Hybrid,8142
+2016,Stockholm,Petrol,32613
+2016,Stockholm,Diesel,23100
+2016,Stockholm,Electric,126696
+2016,Stockholm,Hybrid,66069
+2016,Västra Götaland,Petrol,56264
+2016,Västra Götaland,Diesel,40728
+2016,Västra Götaland,Electric,38194
+2016,Västra Götaland,Hybrid,67886
+2016,Skåne,Petrol,50130
+2016,Skåne,Diesel,34324
+2016,Skåne,Electric,19706
+2016,Skåne,Hybrid,10927
+2016,Uppsala,Petrol,14061
+2016,Uppsala,Diesel,7629
+2016,Uppsala,Electric,14084
+2016,Uppsala,Hybrid,11262
+2016,Östergötland,Petrol,7508
+2016,Östergötland,Diesel,18805
+2016,Östergötland,Electric,14661
+2016,Östergötland,Hybrid,20387
+2016,Dalarna,Petrol,8271
+2016,Dalarna,Diesel,15389
+2016,Dalarna,Electric,5953
+2016,Dalarna,Hybrid,7475
+2016,Gävleborg,Petrol,20746
+2016,Gävleborg,Diesel,5377
+2016,Gävleborg,Electric,12806
+2016,Gävleborg,Hybrid,29417
+2016,Västerbotten,Petrol,18426
+2016,Västerbotten,Diesel,10720
+2016,Västerbotten,Electric,24147
+2016,Västerbotten,Hybrid,15243
+2016,Norrbotten,Petrol,18998
+2016,Norrbotten,Diesel,8443
+2016,Norrbotten,Electric,9534
+2016,Norrbotten,Hybrid,21057
+2016,Jönköping,Petrol,36577
+2016,Jönköping,Diesel,29365
+2016,Jönköping,Electric,13339
+2016,Jönköping,Hybrid,40631
+2017,Stockholm,Petrol,24507
+2017,Stockholm,Diesel,53832
+2017,Stockholm,Electric,150576
+2017,Stockholm,Hybrid,55968
+2017,Västra Götaland,Petrol,51800
+2017,Västra Götaland,Diesel,64132
+2017,Västra Götaland,Electric,53062
+2017,Västra Götaland,Hybrid,21330
+2017,Skåne,Petrol,47649
+2017,Skåne,Diesel,17298
+2017,Skåne,Electric,68463
+2017,Skåne,Hybrid,59833
+2017,Uppsala,Petrol,40488
+2017,Uppsala,Diesel,6320
+2017,Uppsala,Electric,32590
+2017,Uppsala,Hybrid,34619
+2017,Östergötland,Petrol,7117
+2017,Östergötland,Diesel,9048
+2017,Östergötland,Electric,45827
+2017,Östergötland,Hybrid,17787
+2017,Dalarna,Petrol,18058
+2017,Dalarna,Diesel,21492
+2017,Dalarna,Electric,11927
+2017,Dalarna,Hybrid,12180
+2017,Gävleborg,Petrol,27712
+2017,Gävleborg,Diesel,10343
+2017,Gävleborg,Electric,23386
+2017,Gävleborg,Hybrid,28639
+2017,Västerbotten,Petrol,2760
+2017,Västerbotten,Diesel,7635
+2017,Västerbotten,Electric,19698
+2017,Västerbotten,Hybrid,17167
+2017,Norrbotten,Petrol,18596
+2017,Norrbotten,Diesel,10725
+2017,Norrbotten,Electric,12940
+2017,Norrbotten,Hybrid,7503
+2017,Jönköping,Petrol,7729
+2017,Jönköping,Diesel,26528
+2017,Jönköping,Electric,12789
+2017,Jönköping,Hybrid,37134
+2018,Stockholm,Petrol,98898
+2018,Stockholm,Diesel,77382
+2018,Stockholm,Electric,30864
+2018,Stockholm,Hybrid,60429
+2018,Västra Götaland,Petrol,79858
+2018,Västra Götaland,Diesel,32880
+2018,Västra Götaland,Electric,14892
+2018,Västra Götaland,Hybrid,6494
+2018,Skåne,Petrol,27248
+2018,Skåne,Diesel,45903
+2018,Skåne,Electric,68949
+2018,Skåne,Hybrid,56498
+2018,Uppsala,Petrol,19448
+2018,Uppsala,Diesel,36990
+2018,Uppsala,Electric,14994
+2018,Uppsala,Hybrid,11938
+2018,Östergötland,Petrol,33807
+2018,Östergötland,Diesel,25363
+2018,Östergötland,Electric,35063
+2018,Östergötland,Hybrid,52792
+2018,Dalarna,Petrol,3453
+2018,Dalarna,Diesel,13056
+2018,Dalarna,Electric,26611
+2018,Dalarna,Hybrid,21962
+2018,Gävleborg,Petrol,15637
+2018,Gävleborg,Diesel,24068
+2018,Gävleborg,Electric,39222
+2018,Gävleborg,Hybrid,7267
+2018,Västerbotten,Petrol,5664
+2018,Västerbotten,Diesel,15343
+2018,Västerbotten,Electric,22327
+2018,Västerbotten,Hybrid,12500
+2018,Norrbotten,Petrol,6606
+2018,Norrbotten,Diesel,13765
+2018,Norrbotten,Electric,28652
+2018,Norrbotten,Hybrid,18309
+2018,Jönköping,Petrol,16505
+2018,Jönköping,Diesel,13872
+2018,Jönköping,Electric,37395
+2018,Jönköping,Hybrid,22833
+2019,Stockholm,Petrol,70722
+2019,Stockholm,Diesel,72951
+2019,Stockholm,Electric,196887
+2019,Stockholm,Hybrid,115422
+2019,Västra Götaland,Petrol,61362
+2019,Västra Götaland,Diesel,32170
+2019,Västra Götaland,Electric,33604
+2019,Västra Götaland,Hybrid,85582
+2019,Skåne,Petrol,40888
+2019,Skåne,Diesel,34507
+2019,Skåne,Electric,129146
+2019,Skåne,Hybrid,23452
+2019,Uppsala,Petrol,11908
+2019,Uppsala,Diesel,5166
+2019,Uppsala,Electric,28894
+2019,Uppsala,Hybrid,31990
+2019,Östergötland,Petrol,33223
+2019,Östergötland,Diesel,31950
+2019,Östergötland,Electric,7980
+2019,Östergötland,Hybrid,32526
+2019,Dalarna,Petrol,15203
+2019,Dalarna,Diesel,23497
+2019,Dalarna,Electric,7211
+2019,Dalarna,Hybrid,34323
+2019,Gävleborg,Petrol,14542
+2019,Gävleborg,Diesel,20131
+2019,Gävleborg,Electric,25942
+2019,Gävleborg,Hybrid,26106
+2019,Västerbotten,Petrol,7201
+2019,Västerbotten,Diesel,10860
+2019,Västerbotten,Electric,30757
+2019,Västerbotten,Hybrid,6249
+2019,Norrbotten,Petrol,4196
+2019,Norrbotten,Diesel,7377
+2019,Norrbotten,Electric,34333
+2019,Norrbotten,Hybrid,22542
+2019,Jönköping,Petrol,16258
+2019,Jönköping,Diesel,22222
+2019,Jönköping,Electric,23911
+2019,Jönköping,Hybrid,41028
+2020,Stockholm,Petrol,55536
+2020,Stockholm,Diesel,73539
+2020,Stockholm,Electric,27201
+2020,Stockholm,Hybrid,64419
+2020,Västra Götaland,Petrol,58080
+2020,Västra Götaland,Diesel,31878
+2020,Västra Götaland,Electric,122582
+2020,Västra Götaland,Hybrid,48676
+2020,Skåne,Petrol,12391
+2020,Skåne,Diesel,37009
+2020,Skåne,Electric,129830
+2020,Skåne,Hybrid,55582
+2020,Uppsala,Petrol,31220
+2020,Uppsala,Diesel,24625
+2020,Uppsala,Electric,69253
+2020,Uppsala,Hybrid,9328
+2020,Östergötland,Petrol,6862
+2020,Östergötland,Diesel,11999
+2020,Östergötland,Electric,38808
+2020,Östergötland,Hybrid,25513
+2020,Dalarna,Petrol,21016
+2020,Dalarna,Diesel,3214
+2020,Dalarna,Electric,36637
+2020,Dalarna,Hybrid,33317
+2020,Gävleborg,Petrol,14128
+2020,Gävleborg,Diesel,4968
+2020,Gävleborg,Electric,13406
+2020,Gävleborg,Hybrid,7506
+2020,Västerbotten,Petrol,10660
+2020,Västerbotten,Diesel,7260
+2020,Västerbotten,Electric,13153
+2020,Västerbotten,Hybrid,1645
+2020,Norrbotten,Petrol,11966
+2020,Norrbotten,Diesel,9494
+2020,Norrbotten,Electric,30084
+2020,Norrbotten,Hybrid,8898
+2020,Jönköping,Petrol,18000
+2020,Jönköping,Diesel,25884
+2020,Jönköping,Electric,14124
+2020,Jönköping,Hybrid,25595
+2021,Stockholm,Petrol,85341
+2021,Stockholm,Diesel,139494
+2021,Stockholm,Electric,116025
+2021,Stockholm,Hybrid,90123
+2021,Västra Götaland,Petrol,62116
+2021,Västra Götaland,Diesel,47530
+2021,Västra Götaland,Electric,42836
+2021,Västra Götaland,Hybrid,33080
+2021,Skåne,Petrol,56305
+2021,Skåne,Diesel,43189
+2021,Skåne,Electric,151023
+2021,Skåne,Hybrid,21573
+2021,Uppsala,Petrol,20938
+2021,Uppsala,Diesel,36687
+2021,Uppsala,Electric,46580
+2021,Uppsala,Hybrid,21633
+2021,Östergötland,Petrol,4063
+2021,Östergötland,Diesel,42416
+2021,Östergötland,Electric,55471
+2021,Östergötland,Hybrid,19369
+2021,Dalarna,Petrol,20314
+2021,Dalarna,Diesel,7741
+2021,Dalarna,Electric,15945
+2021,Dalarna,Hybrid,7425
+2021,Gävleborg,Petrol,6919
+2021,Gävleborg,Diesel,14043
+2021,Gävleborg,Electric,44961
+2021,Gävleborg,Hybrid,25755
+2021,Västerbotten,Petrol,3843
+2021,Västerbotten,Diesel,33603
+2021,Västerbotten,Electric,47051
+2021,Västerbotten,Hybrid,12594
+2021,Norrbotten,Petrol,8112
+2021,Norrbotten,Diesel,24866
+2021,Norrbotten,Electric,16964
+2021,Norrbotten,Hybrid,3858
+2021,Jönköping,Petrol,24327
+2021,Jönköping,Diesel,11317
+2021,Jönköping,Electric,17724
+2021,Jönköping,Hybrid,16383
+2022,Stockholm,Petrol,36327
+2022,Stockholm,Diesel,26304
+2022,Stockholm,Electric,156264
+2022,Stockholm,Hybrid,54597
+2022,Västra Götaland,Petrol,57214
+2022,Västra Götaland,Diesel,104294
+2022,Västra Götaland,Electric,155928
+2022,Västra Götaland,Hybrid,74352
+2022,Skåne,Petrol,16372
+2022,Skåne,Diesel,38530
+2022,Skåne,Electric,99021
+2022,Skåne,Hybrid,35382
+2022,Uppsala,Petrol,28078
+2022,Uppsala,Diesel,23937
+2022,Uppsala,Electric,93525
+2022,Uppsala,Hybrid,36379
+2022,Östergötland,Petrol,19615
+2022,Östergötland,Diesel,40853
+2022,Östergötland,Electric,40435
+2022,Östergötland,Hybrid,16161
+2022,Dalarna,Petrol,11580
+2022,Dalarna,Diesel,7035
+2022,Dalarna,Electric,32267
+2022,Dalarna,Hybrid,4580
+2022,Gävleborg,Petrol,7797
+2022,Gävleborg,Diesel,8446
+2022,Gävleborg,Electric,7051
+2022,Gävleborg,Hybrid,17678
+2022,Västerbotten,Petrol,4938
+2022,Västerbotten,Diesel,15330
+2022,Västerbotten,Electric,56141
+2022,Västerbotten,Hybrid,7093
+2022,Norrbotten,Petrol,6010
+2022,Norrbotten,Diesel,4966
+2022,Norrbotten,Electric,21186
+2022,Norrbotten,Hybrid,12389
+2022,Jönköping,Petrol,3526
+2022,Jönköping,Diesel,45771
+2022,Jönköping,Electric,48448
+2022,Jönköping,Hybrid,31264
+2023,Stockholm,Petrol,21699
+2023,Stockholm,Diesel,99756
+2023,Stockholm,Electric,186276
+2023,Stockholm,Hybrid,13191
+2023,Västra Götaland,Petrol,38418
+2023,Västra Götaland,Diesel,16376
+2023,Västra Götaland,Electric,39490
+2023,Västra Götaland,Hybrid,65206
+2023,Skåne,Petrol,11055
+2023,Skåne,Diesel,64087
+2023,Skåne,Electric,79761
+2023,Skåne,Hybrid,51919
+2023,Uppsala,Petrol,18795
+2023,Uppsala,Diesel,18970
+2023,Uppsala,Electric,38782
+2023,Uppsala,Hybrid,20409
+2023,Östergötland,Petrol,11502
+2023,Östergötland,Diesel,29625
+2023,Östergötland,Electric,49452
+2023,Östergötland,Hybrid,26525
+2023,Dalarna,Petrol,5987
+2023,Dalarna,Diesel,11393
+2023,Dalarna,Electric,47389
+2023,Dalarna,Hybrid,14863
+2023,Gävleborg,Petrol,2542
+2023,Gävleborg,Diesel,6256
+2023,Gävleborg,Electric,23839
+2023,Gävleborg,Hybrid,6780
+2023,Västerbotten,Petrol,10707
+2023,Västerbotten,Diesel,5805
+2023,Västerbotten,Electric,49639
+2023,Västerbotten,Hybrid,6643
+2023,Norrbotten,Petrol,11855
+2023,Norrbotten,Diesel,8325
+2023,Norrbotten,Electric,19519
+2023,Norrbotten,Hybrid,18659
+2023,Jönköping,Petrol,23068
+2023,Jönköping,Diesel,3133
+2023,Jönköping,Electric,44159
+2023,Jönköping,Hybrid,17634
